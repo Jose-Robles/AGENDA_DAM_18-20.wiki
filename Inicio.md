@@ -1,1 +1,0 @@
-Proyecto de Agenda Grupal, para la Clase de CFGS Desarrollo de Aplicaciones Multiplataforma.
