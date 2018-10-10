@@ -1,5 +1,7 @@
 # Ejercicios
 ## Día 10/10/18:
-* En la plataforma MySQL Workbench diseñar los tres ejemplos restantes que quedaban en los apuntes
-* Entrar en la plataforma y buscar un documento llamado "Ejercicios de Repaso de tipos de correspondencia". -->De ese documento modularemos como lo hizo Eva en la pizarra
+* En la plataforma MySQL Workbench diseñar los Ejemplos de los apuntes.
+* Ejercicios de Repaso de tipos de correspondencia --> Modular en la pizarra como lo hizo Eva.
+## Día 15/10/18:
+* Los Seis Ejemplos de Clase hay que hacerlos, convertirlos en BBDD e introducirle datos. (LOS PIDE)
 # Exámenes
