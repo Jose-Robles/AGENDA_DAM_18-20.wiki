@@ -1,3 +1,4 @@
 # Ejercicios
-## Día
+## Día 22/10/18
+* Ejercicios de Poemas de Otoño
 # Exámenes
