@@ -2,3 +2,8 @@
 # Exámenes
 ## Día 18/10/18
 * Tema 1
+
+***
+
+#### Apuntes
+- Este es un link a los apuntes comunitarios de [Entornos de Desarrollo](https://github.com/Jose-Robles/DAM/tree/master/Entorno%20de%20Desarrollo).
