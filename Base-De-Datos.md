@@ -6,3 +6,9 @@
 * Los Seis Ejemplos de Clase hay que hacerlos (MySQL Workbench), convertirlos en BBDD e introducirle datos. (LOS PIDE).
 * PDF "Ejercicios del 1 al 5". (Solo en Papel).
 # Exámenes
+No existen aún.
+
+***
+
+#### Apuntes
+- Este es un link a los apuntes comunitarios de [Bases de Datos](https://github.com/Jose-Robles/DAM/tree/master/BBDD).
