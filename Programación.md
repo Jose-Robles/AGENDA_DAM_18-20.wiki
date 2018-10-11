@@ -7,4 +7,4 @@
 * Hasta el  Ejercicio 36 (T05).
 
 # Exámenes
-*Se fechará la semana del 15 el primer examen, será en próximas semanas.
+* Se fechará la semana del 15 el primer examen, será en próximas semanas.
