@@ -1,6 +1,6 @@
 # Ejercicios
 ## Día ??/??/??
-* Presentación sobre Métrica V.3 (T2), utilizar cualquier plataforma a excepción de PowerPoint y Prezi.
+* Presentación sobre Métrica V.3 (T2), utilizar cualquier plataforma a excepción de PowerPoint y Prezi. (T3).
 # Exámenes
 ## Día 18/10/18
 * Tema 1
