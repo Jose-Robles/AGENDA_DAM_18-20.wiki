@@ -6,7 +6,7 @@
 * Los Seis Ejemplos de Clase hay que hacerlos (MySQL Workbench), convertirlos en BBDD e introducirle datos. (LOS PIDE).
 * PDF "Ejercicios del 1 al 5". (Solo en Papel).
 ## Día 17/10/18:
-* Pasar PDF "Ejercicios del 1 al 5" a MySQL Workbench. Convertirlo a BD e Introducir Datos.
+* Pasar PDF "Ejercicios del 1 al 5" a MySQL Workbench, convertirlo a BD e introducir datos.
 # Exámenes
 No existen aún.
 
