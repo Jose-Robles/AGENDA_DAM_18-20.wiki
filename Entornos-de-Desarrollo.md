@@ -3,7 +3,10 @@
 * Fecha "límite" para la presentación sobre Métrica V.3 (T2), utilizar cualquier plataforma a excepción de PowerPoint y Prezi. (T3).
 # Exámenes
 ## Día 18/10/18
-* Tema 1
+* Tema 1 (Pdf del tema 1)
+
+## Día 29/10/18
+* Tema 2 (Los dos siguientes pdf) 
 
 ***
 
