@@ -7,4 +7,5 @@
 * Hasta el  Ejercicio 36 (T05).
 
 # Exámenes
-* Se fechará la semana del 15 el primer examen, será en próximas semanas.
+## Día 24/10/18:
+* Temas 1-5
