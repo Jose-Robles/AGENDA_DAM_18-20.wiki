@@ -8,8 +8,11 @@
 ## Día 17/10/18:
 * Pasar PDF "Ejercicios del 1 al 5" a MySQL Workbench, convertirlo a BD e introducir datos.
 * Hacer el primero del nuevo PDF
+## Día 22/10/18:
+* Ejemplo 3 del tema 2.
+* Ejercicio 7 (Si es posible en 3 versiones)
 # Exámenes
-## <tab>1º Trimestre:
+## 1º Trimestre:
 * ## Día 5/11/18
 * * #### _Tema 1 y Tema 2 (1º parte: D.E.D)_
 * ## Día X/11/18
