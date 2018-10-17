@@ -10,3 +10,8 @@
 # Exámenes
 ## Día 24/10/18:
 * Temas 1-5
+
+***
+
+#### Apuntes
+- Este es un link a los apuntes comunitarios de [Programación](https://github.com/Jose-Robles/DAM/tree/master/Programaci%C3%B3n).
