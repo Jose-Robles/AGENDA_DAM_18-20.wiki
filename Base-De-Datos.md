@@ -9,7 +9,7 @@
 * Pasar PDF "Ejercicios del 1 al 5" a MySQL Workbench, convertirlo a BD e introducir datos.
 * Hacer el primero del nuevo PDF
 # Exámenes
-No existen aún.
+## Día /10/18
 
 ***
 
