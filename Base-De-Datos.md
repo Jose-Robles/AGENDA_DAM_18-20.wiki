@@ -9,7 +9,10 @@
 * Pasar PDF "Ejercicios del 1 al 5" a MySQL Workbench, convertirlo a BD e introducir datos.
 * Hacer el primero del nuevo PDF
 # Exámenes
-## Día /10/18
+## Día 5/11/18
+#### Tema 1 y Tema 2 (1º parte: D.E.D)
+## Día X/11/18
+#### Tema 4 y 5 (Normalización; Algebra y cálculo relacional; SQL[LMD])
 
 ***
 
