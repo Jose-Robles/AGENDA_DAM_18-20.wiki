@@ -8,10 +8,9 @@
 ## Día 24/10/18:
 * Todos los ejercicios restantes (T05).
 # Exámenes
-## Día 24/10/18:
-* Temas 1-5
-
-***
+## 1º Trimestre:
+* ## Día 24/10/18
+* * #### _Tema 1-5_
 
 #### Apuntes
 - Este es un link a los apuntes comunitarios de [Programación](https://github.com/Jose-Robles/DAM/tree/master/Programaci%C3%B3n).
