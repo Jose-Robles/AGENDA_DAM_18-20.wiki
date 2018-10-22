@@ -11,6 +11,7 @@
 ## Día 22/10/18:
 * Ejemplo 3 del tema 2.
 * Ejercicio 7 (Si es posible en 3 versiones)
+## Día 24/10/18
 # Exámenes
 ## 1º Trimestre:
 * ## Día 5/11/18
