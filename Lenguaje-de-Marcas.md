@@ -1,6 +1,8 @@
 # Ejercicios
 ## Día 22/10/18
-* Ejercicios de Poemas de Otoño (Moodle)
+* Ejercicios de Poemas de Otoño [(Moodle)](http://iescampanillas.com/moodle/course/view.php?id=59)
+## Día 31/10/18
+* Entrega de la página web de Halloween [(Moodle)](http://iescampanillas.com/moodle/course/view.php?id=59)
 # Exámenes
 No existen aún.
 
