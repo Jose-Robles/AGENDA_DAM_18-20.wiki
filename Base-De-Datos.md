@@ -13,6 +13,7 @@
 * Ejercicio 7 (Si es posible en 3 versiones)
 ## Día 24/10/18
 * Ejemplo 8 y 9
+# Exámenes
 ## 1º Trimestre:
 * ## Día 5/11/18
 * * #### _Tema 1 y Tema 2 (1º parte: D.E.D)_
