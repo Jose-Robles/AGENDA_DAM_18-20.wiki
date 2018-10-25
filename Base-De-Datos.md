@@ -16,7 +16,6 @@
 ## Día 29/10/18
 * Ejercicio 10 y 11.
 # Exámenes:
-* 
 ## 1º Trimestre:
 * ## Día 5/11/18
 * * #### _Tema 1 y Tema 2 (1º parte: D.E.D)_
