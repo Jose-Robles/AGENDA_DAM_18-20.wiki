@@ -2,7 +2,7 @@
 ## Día 16/10/18
 * Práctica del Procesador.
 ## Días 09/11/18
-* Instalar Wordpress
+* Instalar Wordpress en un Hosting
 # Exámenes
 No existen datos aun.
 
