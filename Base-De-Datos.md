@@ -26,3 +26,4 @@
 
 #### Apuntes
 - Este es un link a los apuntes comunitarios de [Bases de Datos](https://github.com/Jose-Robles/DAM/tree/master/BBDD).
+- Si necesitas los apuntes o los enunciados de los ejercicios pulsa [aquí](https://drive.google.com/open?id=1I_gbECuReeWsar0usZcKhkIG1IPpAEeZ)
