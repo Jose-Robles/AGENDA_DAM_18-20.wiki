@@ -1,6 +1,8 @@
 # Ejercicios
 ## Día 05/11/18
-* Fecha "límite" para la presentación sobre Métrica V.3 (T2) (Chirimoya/Powtoon)
+* Fecha "límite" para la presentación sobre Métrica V.3 (T2) (Chirimoya/Powtoon).
+## Día 12/11/18
+* Fecha "límite" de catalogación de usuarios en el proceso PSI de métrica.
 # Exámenes
 ## 1º Trimestre:
 * ## Día 18/10/18
