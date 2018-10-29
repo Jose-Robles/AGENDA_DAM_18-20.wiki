@@ -12,3 +12,5 @@
 
 #### Apuntes
 - Este es un link a los apuntes comunitarios de [Entornos de Desarrollo](https://github.com/Jose-Robles/DAM/tree/master/Entorno%20de%20Desarrollo).
+
+- Si necesitas los apuntes porque la Moodle no funciona; [aquí](https://drive.google.com/open?id=1NrlB-BIpfq1DuX8IhVttt9zDdyci52iA) los tienes. 
