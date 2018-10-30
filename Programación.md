@@ -7,6 +7,8 @@
 * Hasta el  Ejercicio 36 (T05).
 ## Día 24/10/18:
 * Todos los ejercicios restantes (T05).
+## Día 31/10/18:
+* Mínimo hasta el ejercicio 10 (T06).
 # Exámenes
 ## 1º Trimestre:
 * ## Día 24/10/18
