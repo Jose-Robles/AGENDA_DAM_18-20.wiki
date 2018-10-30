@@ -1,7 +1,9 @@
 # Ejercicios
 ## Día 16/10/18
 * Práctica del Procesador.
-## Días 09/11/18
+## Día 06/11/18
+* Práctica Memoria RAM
+## Día 09/11/18
 * Instalar Wordpress en un Hosting
 # Exámenes
 No existen datos aun.
