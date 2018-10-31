@@ -19,7 +19,7 @@
 ## 1º Trimestre:
 * ## Día 5/11/18
 * * #### _Tema 1 y Tema 2 (1º parte: D.E.D)_
-* ## Día X/11/18
+* ## Día 14/11/18
 * * #### _Tema 4 y 5 (Normalización; Algebra y cálculo relacional; SQL[LMD])_
 * ## Día 12/12/18
 * * #### _Examen de SQL_
