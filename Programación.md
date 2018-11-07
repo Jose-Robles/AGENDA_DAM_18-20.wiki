@@ -12,7 +12,9 @@
 ## Día 06/11/18:
 * Terminar todos los ejercicios (T06).
 ## Día 07/11/18:
-* Mínimo hasta el ejercicio 5 (Tema07).
+* Mínimo hasta el ejercicio 5 (T07).
+## Día 08/11/18:
+* Mínimo hasta el ejercicio 10 (T07).
 # Exámenes
 ## 1º Trimestre:
 * ## Día 24/10/18
